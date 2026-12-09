@@ -1,0 +1,6 @@
+{
+  "name": "External Confirmation Generator Pro",
+  "description": "Bulk-create external confirmation documents in your browser using .docx [tags] or .pdf form fields and Excel data, with optional Google Drive import and export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
